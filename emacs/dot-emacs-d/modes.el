@@ -58,7 +58,8 @@
 (add-hook 'tsx-ts-mode-hook 'eglot-ensure)
 (add-to-list 'auto-mode-alist '("\\\.ts?\\\'" . typescript-ts-mode))
 (add-to-list 'auto-mode-alist '("\\\.tsx?\\\'" . tsx-ts-mode))
-
+(setq flymake-indicator-type nil)
+(setq flymake-fringe-indicator-position nil)
 
 ;; lua-mode
 ;;; code:
