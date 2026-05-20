@@ -4,7 +4,7 @@ set -e
 here=$(realpath $(dirname "$0"))
 
 mkdir -p ~/.config/alacritty/
-ln -sfn $here/alacritty.yml ~/.config/alacritty/alacritty.yml
+ln -sfn $here/alacritty.toml ~/.config/alacritty/alacritty.toml
 echo "Symlinked Alacritty configuration"
 
 mkdir -p ~/.config/keynav/
