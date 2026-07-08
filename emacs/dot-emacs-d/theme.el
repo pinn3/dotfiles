@@ -49,11 +49,16 @@ Has no effect if the character before point is not of the syntax class ')'."
     (when matching-text (message matching-text))))
 
 
-;; Indent-guides
-(require 'indent-guide)
-(indent-guide-global-mode)
-;(setq indent-guide-recursive t)
-(setq indent-guide-delay 0.2)
+;; Indent-bars
+(require 'indent-bars)
+(add-hook 'python-mode-hook (lambda () 
+                              (setq
+                               indent-bars-pattern "."
+                               indent-bars-width-frac 0.1
+                               indent-bars-pad-frac 0.25
+                               indent-bars-color-by-depth nil
+                               indent-bars-highlight-current-depth '(:face default :blend 1))
+                              (indent-bars-mode)))
 
 
 ;; Neotree
